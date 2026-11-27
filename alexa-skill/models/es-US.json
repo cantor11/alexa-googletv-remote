@@ -1,0 +1,433 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "control tele",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "SubirVolumenIntent",
+          "slots": [
+            {
+              "name": "cantidad",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "sube el volumen",
+            "más volumen",
+            "sube el volumen de la tele",
+            "sube el volumen del televisor",
+            "sube el sonido",
+            "sube el volumen {cantidad}",
+            "sube el volumen {cantidad} puntos",
+            "sube {cantidad} el volumen",
+            "sube {cantidad} puntos el volumen",
+            "sube el volumen de la tele {cantidad} puntos"
+          ]
+        },
+        {
+          "name": "BajarVolumenIntent",
+          "slots": [
+            {
+              "name": "cantidad",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "baja el volumen",
+            "menos volumen",
+            "baja el volumen de la tele",
+            "baja el volumen del televisor",
+            "baja el sonido",
+            "baja el volumen {cantidad}",
+            "baja el volumen {cantidad} puntos",
+            "baja {cantidad} el volumen",
+            "baja {cantidad} puntos el volumen",
+            "baja el volumen de la tele {cantidad} puntos"
+          ]
+        },
+        {
+          "name": "FijarVolumenIntent",
+          "slots": [
+            {
+              "name": "nivel",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "pon el volumen en {nivel}",
+            "pon el volumen al {nivel} por ciento",
+            "pon el volumen a {nivel}",
+            "volumen en {nivel}",
+            "volumen al {nivel} por ciento",
+            "fija el volumen en {nivel}",
+            "ajusta el volumen a {nivel}",
+            "ajusta el volumen al {nivel} por ciento"
+          ]
+        },
+        {
+          "name": "SilenciarIntent",
+          "slots": [],
+          "samples": [
+            "silencia la tele",
+            "silencia el televisor",
+            "pon silencio",
+            "pon en silencio",
+            "silencio",
+            "mute",
+            "quita el sonido",
+            "calla la tele"
+          ]
+        },
+        {
+          "name": "DesilenciarIntent",
+          "slots": [],
+          "samples": [
+            "quita el silencio",
+            "desilencia la tele",
+            "desilencia el televisor",
+            "activa el sonido",
+            "vuelve el sonido",
+            "quita el mute",
+            "devuelve el sonido"
+          ]
+        },
+        {
+          "name": "ApagarTeleIntent",
+          "slots": [],
+          "samples": [
+            "apaga la tele",
+            "apaga el televisor",
+            "suspende la tele",
+            "apaga la pantalla",
+            "duerme la tele",
+            "pon la tele en reposo"
+          ]
+        },
+        {
+          "name": "MenuApagadoIntent",
+          "slots": [],
+          "samples": [
+            "abre el menú de apagado",
+            "menú de apagado",
+            "opciones de apagado",
+            "muestra el menú de energía"
+          ]
+        },
+        {
+          "name": "PausarReanudarIntent",
+          "slots": [],
+          "samples": [
+            "pausa la tele",
+            "reanuda",
+            "play",
+            "pausa o reanuda",
+            "continúa la reproducción",
+            "reanuda el video"
+          ]
+        },
+        {
+          "name": "ReproducirIntent",
+          "slots": [],
+          "samples": [
+            "reproduce",
+            "pon play",
+            "dale play",
+            "reproducir video",
+            "seguir viendo"
+          ]
+        },
+        {
+          "name": "PausarIntent",
+          "slots": [],
+          "samples": [
+            "pon pausa",
+            "pausa el video",
+            "detén el video",
+            "detener reproducción",
+            "pausar"
+          ]
+        },
+        {
+          "name": "SiguienteIntent",
+          "slots": [],
+          "samples": [
+            "siguiente",
+            "siguiente video",
+            "siguiente canción",
+            "cambia al siguiente",
+            "pasa al siguiente"
+          ]
+        },
+        {
+          "name": "AnteriorIntent",
+          "slots": [],
+          "samples": [
+            "anterior",
+            "video anterior",
+            "canción anterior",
+            "vuelve al anterior",
+            "regresa al anterior"
+          ]
+        },
+        {
+          "name": "AdelantarIntent",
+          "slots": [],
+          "samples": [
+            "adelanta",
+            "adelanta el video",
+            "avanza el video",
+            "avanza rápido"
+          ]
+        },
+        {
+          "name": "RetrocederIntent",
+          "slots": [],
+          "samples": [
+            "retrocede",
+            "retrocede el video",
+            "regresa el video",
+            "rebobina"
+          ]
+        },
+        {
+          "name": "IrInicioIntent",
+          "slots": [],
+          "samples": [
+            "ve al inicio",
+            "pantalla principal",
+            "ir a inicio",
+            "menú principal",
+            "home"
+          ]
+        },
+        {
+          "name": "VolverAtrasIntent",
+          "slots": [],
+          "samples": [
+            "atrás",
+            "vuelve atrás",
+            "regresa",
+            "volver",
+            "salir de aquí"
+          ]
+        },
+        {
+          "name": "AppsRecientesIntent",
+          "slots": [],
+          "samples": [
+            "apps recientes",
+            "aplicaciones recientes",
+            "aplicaciones abiertas",
+            "muestra las aplicaciones abiertas"
+          ]
+        },
+        {
+          "name": "AbrirAppIntent",
+          "slots": [
+            {
+              "name": "app",
+              "type": "TVAppName"
+            }
+          ],
+          "samples": [
+            "abre {app}",
+            "abrir {app}",
+            "pon {app}",
+            "inicia {app}",
+            "lanza {app}",
+            "abre la aplicación {app}",
+            "quiero ver {app}"
+          ]
+        },
+        {
+          "name": "BuscarYouTubeIntent",
+          "slots": [
+            {
+              "name": "consulta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "busca {consulta} en youtube",
+            "buscar {consulta} en youtube",
+            "pon {consulta} en youtube",
+            "busca videos de {consulta} en youtube",
+            "reproduce {consulta} en youtube"
+          ]
+        },
+        {
+          "name": "ConsultarEstadoIntent",
+          "slots": [],
+          "samples": [
+            "cómo está la tele",
+            "estado de la tele",
+            "está encendida la tele",
+            "está conectada la tele",
+            "qué volumen tiene la tele",
+            "revisa la tele"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "TVAppName",
+          "values": [
+            {
+              "id": "youtube",
+              "name": {
+                "value": "YouTube",
+                "synonyms": ["you tube"]
+              }
+            },
+            {
+              "id": "netflix",
+              "name": {
+                "value": "Netflix",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "prime_video",
+              "name": {
+                "value": "Prime Video",
+                "synonyms": ["Amazon Prime", "Amazon Video", "Prime"]
+              }
+            },
+            {
+              "id": "disney_plus",
+              "name": {
+                "value": "Disney Plus",
+                "synonyms": ["Disney"]
+              }
+            },
+            {
+              "id": "spotify",
+              "name": {
+                "value": "Spotify",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "max",
+              "name": {
+                "value": "Max",
+                "synonyms": ["HBO Max", "HBO"]
+              }
+            },
+            {
+              "id": "twitch",
+              "name": {
+                "value": "Twitch",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "plex",
+              "name": {
+                "value": "Plex",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "apple_tv",
+              "name": {
+                "value": "Apple TV",
+                "synonyms": ["Apple TV Plus"]
+              }
+            },
+            {
+              "id": "paramount_plus",
+              "name": {
+                "value": "Paramount Plus",
+                "synonyms": ["Paramount"]
+              }
+            },
+            {
+              "id": "crunchyroll",
+              "name": {
+                "value": "Crunchyroll",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "kodi",
+              "name": {
+                "value": "Kodi",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "smarttube",
+              "name": {
+                "value": "SmartTube",
+                "synonyms": ["Smart Tube"]
+              }
+            },
+            {
+              "id": "pluto_tv",
+              "name": {
+                "value": "Pluto TV",
+                "synonyms": ["Pluto"]
+              }
+            },
+            {
+              "id": "vix",
+              "name": {
+                "value": "ViX",
+                "synonyms": ["Vix Plus"]
+              }
+            },
+            {
+              "id": "mercado_play",
+              "name": {
+                "value": "Mercado Play",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "tubi",
+              "name": {
+                "value": "Tubi",
+                "synonyms": ["Tubi TV"]
+              }
+            },
+            {
+              "id": "stremio",
+              "name": {
+                "value": "Stremio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "settings",
+              "name": {
+                "value": "Ajustes",
+                "synonyms": ["Configuración", "Opciones del televisor"]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Control TV Alexa</string>
+    <string name="app_subtitle">Puente MQTT TLS para Panasonic Google TV</string>
+    <string name="accessibility_service_label">Control Remoto Alexa TV</string>
+    <string name="accessibility_service_description">Permite ejecutar acciones del sistema (suspender pantalla, menu de apagado, inicio, atras y recientes) a partir de comandos enviados desde tu skill privada de Alexa via MQTT.</string>
+
+    <string name="notification_channel_name">Control Remoto MQTT</string>
+    <string name="notification_channel_desc">Mantiene activa la conexion MQTT TLS para recibir comandos de Alexa.</string>
+    <string name="notification_title">Control TV Alexa activo</string>
+
+    <string name="section_status">Estado del Sistema</string>
+    <string name="section_service">Control del Servicio</string>
+    <string name="section_permissions">Permisos del Televisor</string>
+    <string name="section_tests">Pruebas Locales (sin Alexa)</string>
+    <string name="section_log">Ultimos Comandos</string>
+
+    <string name="btn_start_restart">Iniciar / Reiniciar Servicio</string>
+    <string name="btn_stop_service">Detener Servicio</string>
+    <string name="btn_configure_mqtt">Configurar Broker MQTT</string>
+    <string name="btn_open_accessibility">Abrir Accesibilidad</string>
+    <string name="btn_battery_opt">Exclusion de Bateria</string>
+    <string name="btn_overlay_perm">Permiso Superposicion (BAL)</string>
+    <string name="btn_notif_perm">Permiso Notificaciones</string>
+
+    <string name="btn_test_vol_up">Probar Volumen +</string>
+    <string name="btn_test_vol_down">Probar Volumen -</string>
+    <string name="btn_test_mute">Probar Silenciar</string>
+    <string name="btn_test_unmute">Quitar Silencio</string>
+    <string name="btn_test_play_pause">Probar Play / Pausa</string>
+    <string name="btn_test_youtube">Probar Abrir YouTube</string>
+    <string name="btn_test_home">Probar Ir a Inicio</string>
+    <string name="btn_test_power_off">Probar Apagar Pantalla</string>
+    <string name="btn_test_power_dialog">Menu Apagado</string>
+
+    <string name="dialog_mqtt_title">Configuracion Broker MQTT (TLS)</string>
+    <string name="dialog_save">Guardar y Reconectar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="hint_host">Host (ej. xxx.ala.us-east-1.emqxsl.com)</string>
+    <string name="hint_port">Puerto TLS (8883)</string>
+    <string name="hint_user">Usuario MQTT</string>
+    <string name="hint_pass">Contrasena MQTT</string>
+    <string name="hint_prefix">Prefijo de topico (panasonic/tv)</string>
+</resources>

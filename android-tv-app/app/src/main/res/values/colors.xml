@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tv_bg">#0D1117</color>
+    <color name="tv_card_bg">#161B22</color>
+    <color name="tv_card_border">#30363D</color>
+    <color name="tv_text_primary">#F0F6FC</color>
+    <color name="tv_text_secondary">#8B949E</color>
+    <color name="tv_accent">#38BDF8</color>
+    <color name="tv_accent_pressed">#0284C7</color>
+    <color name="tv_button_bg">#21262D</color>
+    <color name="tv_button_focused_bg">#1E3A5F</color>
+    <color name="tv_status_ok">#3FB950</color>
+    <color name="tv_status_warn">#D29922</color>
+    <color name="tv_status_error">#F85149</color>
+    <color name="ic_launcher_bg">#0F172A</color>
+</resources>

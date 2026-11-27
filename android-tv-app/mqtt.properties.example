@@ -1,0 +1,9 @@
+# Copiar este archivo como mqtt.properties (ignorado por Git) antes de compilar el APK
+# para incrustar tus credenciales del broker MQTT TLS (ej. EMQX Cloud Serverless).
+# Tambien pueden editarse luego desde la pantalla principal de la app en el TV.
+
+MQTT_HOST=TU_CLUSTER.ala.us-east-1.emqxsl.com
+MQTT_PORT=8883
+MQTT_USER=tv_alexa
+MQTT_PASS=TU_PASSWORD
+MQTT_TOPIC_PREFIX=panasonic/tv

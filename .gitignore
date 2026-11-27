@@ -1,0 +1,32 @@
+# Credenciales y configuracion local sensible
+.env
+*.env
+mqtt.properties
+android-tv-app/mqtt.properties
+android-tv-app/local.properties
+alexa-skill/lambda/local_secrets.py
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Android / Gradle
+android-tv-app/.gradle/
+android-tv-app/build/
+android-tv-app/app/build/
+android-tv-app/.idea/
+android-tv-app/*.iml
+android-tv-app/captures/
+android-tv-app/.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/

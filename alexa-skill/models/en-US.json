@@ -1,0 +1,407 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "tv remote",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "SubirVolumenIntent",
+          "slots": [
+            {
+              "name": "cantidad",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "turn up the volume",
+            "volume up",
+            "increase volume",
+            "louder",
+            "turn the tv up",
+            "turn up the volume by {cantidad}",
+            "volume up {cantidad}",
+            "increase volume by {cantidad}"
+          ]
+        },
+        {
+          "name": "BajarVolumenIntent",
+          "slots": [
+            {
+              "name": "cantidad",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "turn down the volume",
+            "volume down",
+            "decrease volume",
+            "quieter",
+            "turn the tv down",
+            "turn down the volume by {cantidad}",
+            "volume down {cantidad}",
+            "decrease volume by {cantidad}"
+          ]
+        },
+        {
+          "name": "FijarVolumenIntent",
+          "slots": [
+            {
+              "name": "nivel",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "set volume to {nivel}",
+            "set volume to {nivel} percent",
+            "volume {nivel}",
+            "volume {nivel} percent",
+            "change volume to {nivel}"
+          ]
+        },
+        {
+          "name": "SilenciarIntent",
+          "slots": [],
+          "samples": [
+            "mute",
+            "mute the tv",
+            "mute television",
+            "silence the tv",
+            "turn off sound"
+          ]
+        },
+        {
+          "name": "DesilenciarIntent",
+          "slots": [],
+          "samples": [
+            "unmute",
+            "unmute the tv",
+            "unmute television",
+            "restore sound",
+            "turn sound back on"
+          ]
+        },
+        {
+          "name": "ApagarTeleIntent",
+          "slots": [],
+          "samples": [
+            "turn off the tv",
+            "power off the tv",
+            "sleep the tv",
+            "turn off the screen",
+            "put the tv to sleep"
+          ]
+        },
+        {
+          "name": "MenuApagadoIntent",
+          "slots": [],
+          "samples": [
+            "open power menu",
+            "power menu",
+            "show power options",
+            "power dialog"
+          ]
+        },
+        {
+          "name": "PausarReanudarIntent",
+          "slots": [],
+          "samples": [
+            "play pause",
+            "toggle play",
+            "resume tv",
+            "pause or resume"
+          ]
+        },
+        {
+          "name": "ReproducirIntent",
+          "slots": [],
+          "samples": [
+            "play",
+            "resume",
+            "resume playback",
+            "continue playing"
+          ]
+        },
+        {
+          "name": "PausarIntent",
+          "slots": [],
+          "samples": [
+            "pause",
+            "pause the tv",
+            "pause the video",
+            "pause playback"
+          ]
+        },
+        {
+          "name": "SiguienteIntent",
+          "slots": [],
+          "samples": [
+            "next",
+            "next video",
+            "next track",
+            "skip forward"
+          ]
+        },
+        {
+          "name": "AnteriorIntent",
+          "slots": [],
+          "samples": [
+            "previous",
+            "previous video",
+            "previous track",
+            "go to previous"
+          ]
+        },
+        {
+          "name": "AdelantarIntent",
+          "slots": [],
+          "samples": [
+            "fast forward",
+            "skip ahead",
+            "forward video"
+          ]
+        },
+        {
+          "name": "RetrocederIntent",
+          "slots": [],
+          "samples": [
+            "rewind",
+            "rewind video",
+            "skip back"
+          ]
+        },
+        {
+          "name": "IrInicioIntent",
+          "slots": [],
+          "samples": [
+            "go home",
+            "home screen",
+            "main screen",
+            "open home"
+          ]
+        },
+        {
+          "name": "VolverAtrasIntent",
+          "slots": [],
+          "samples": [
+            "go back",
+            "back",
+            "return",
+            "press back"
+          ]
+        },
+        {
+          "name": "AppsRecientesIntent",
+          "slots": [],
+          "samples": [
+            "recent apps",
+            "open recent apps",
+            "show recent apps",
+            "app switcher"
+          ]
+        },
+        {
+          "name": "AbrirAppIntent",
+          "slots": [
+            {
+              "name": "app",
+              "type": "TVAppName"
+            }
+          ],
+          "samples": [
+            "open {app}",
+            "launch {app}",
+            "start {app}",
+            "switch to {app}",
+            "open {app} on the tv"
+          ]
+        },
+        {
+          "name": "BuscarYouTubeIntent",
+          "slots": [
+            {
+              "name": "consulta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "search {consulta} on youtube",
+            "search youtube for {consulta}",
+            "find {consulta} on youtube",
+            "look up {consulta} on youtube",
+            "play {consulta} on youtube"
+          ]
+        },
+        {
+          "name": "ConsultarEstadoIntent",
+          "slots": [],
+          "samples": [
+            "tv status",
+            "check tv status",
+            "is the tv on",
+            "is the tv online",
+            "what is the tv volume"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "TVAppName",
+          "values": [
+            {
+              "id": "youtube",
+              "name": {
+                "value": "YouTube",
+                "synonyms": ["you tube"]
+              }
+            },
+            {
+              "id": "netflix",
+              "name": {
+                "value": "Netflix",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "prime_video",
+              "name": {
+                "value": "Prime Video",
+                "synonyms": ["Amazon Prime", "Amazon Video", "Prime"]
+              }
+            },
+            {
+              "id": "disney_plus",
+              "name": {
+                "value": "Disney Plus",
+                "synonyms": ["Disney"]
+              }
+            },
+            {
+              "id": "spotify",
+              "name": {
+                "value": "Spotify",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "max",
+              "name": {
+                "value": "Max",
+                "synonyms": ["HBO Max", "HBO"]
+              }
+            },
+            {
+              "id": "twitch",
+              "name": {
+                "value": "Twitch",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "plex",
+              "name": {
+                "value": "Plex",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "apple_tv",
+              "name": {
+                "value": "Apple TV",
+                "synonyms": ["Apple TV Plus"]
+              }
+            },
+            {
+              "id": "paramount_plus",
+              "name": {
+                "value": "Paramount Plus",
+                "synonyms": ["Paramount"]
+              }
+            },
+            {
+              "id": "crunchyroll",
+              "name": {
+                "value": "Crunchyroll",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "kodi",
+              "name": {
+                "value": "Kodi",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "smarttube",
+              "name": {
+                "value": "SmartTube",
+                "synonyms": ["Smart Tube"]
+              }
+            },
+            {
+              "id": "pluto_tv",
+              "name": {
+                "value": "Pluto TV",
+                "synonyms": ["Pluto"]
+              }
+            },
+            {
+              "id": "vix",
+              "name": {
+                "value": "ViX",
+                "synonyms": ["Vix Plus"]
+              }
+            },
+            {
+              "id": "mercado_play",
+              "name": {
+                "value": "Mercado Play",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "tubi",
+              "name": {
+                "value": "Tubi",
+                "synonyms": ["Tubi TV"]
+              }
+            },
+            {
+              "id": "stremio",
+              "name": {
+                "value": "Stremio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "settings",
+              "name": {
+                "value": "Settings",
+                "synonyms": ["TV Settings", "System Settings"]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
